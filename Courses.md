@@ -12,6 +12,7 @@
 4. Stanford CS224U Natural Language Understandinghttps://online.stanford.edu/courses/cs224u-natural-language-understanding
 5. Stanford CS228 Probabilistic Graphical Models: Principles and Techniques https://online.stanford.edu/courses/cs228-probabilistic-graphical-models-principles-and-techniques
 6. Stanford CS224V Conversational Virtual Assistants with Deep Learning https://web.stanford.edu/class/cs224v/
+7. Stanford CS224S Spoken Language Processinghttps://web.stanford.edu/class/cs224s/
 
 
 ### Robotics 
