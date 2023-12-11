@@ -11,6 +11,8 @@
 3. Stanford CS224R Deep Reinforcement Learning https://online.stanford.edu/courses/cs224r-deep-reinforcement-learning
 4. Stanford CS224U Natural Language Understandinghttps://online.stanford.edu/courses/cs224u-natural-language-understanding
 5. Stanford CS228 Probabilistic Graphical Models: Principles and Techniques https://online.stanford.edu/courses/cs228-probabilistic-graphical-models-principles-and-techniques
+6. Stanford CS224V Conversational Virtual Assistants with Deep Learning https://web.stanford.edu/class/cs224v/
+
 
 ### Robotics 
 Stanford CS223A Introduction to Robotics https://online.stanford.edu/courses/cs223a-introduction-robotics
