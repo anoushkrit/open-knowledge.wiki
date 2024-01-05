@@ -15,6 +15,14 @@
 7. Stanford CS224S Spoken Language Processing https://web.stanford.edu/class/cs224s/
 
 
+### Deeplearning.ai
+1. **RAG** Retrieval Augmented Generation. https://www.deeplearning.ai/short-courses/advanced-retrieval-for-ai/
+2. **RLHF** https://www.deeplearning.ai/short-courses/reinforcement-learning-from-human-feedback
+3. Building and Evaluating Advanced RAG Applications https://www.deeplearning.ai/short-courses/building-evaluating-advanced-rag
+4. MLOps Specialization. https://www.deeplearning.ai/courses/machine-learning-engineering-for-production-mlops/
+
+
+
 ### Robotics 
 Stanford CS223A Introduction to Robotics https://online.stanford.edu/courses/cs223a-introduction-robotics
 Stanford AA274A Principles of Robot Autonomy I https://online.stanford.edu/courses/aa274a-principles-robot-autonomy-i
