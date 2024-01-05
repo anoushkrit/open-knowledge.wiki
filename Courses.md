@@ -6,6 +6,7 @@
 6. **MIT** Introduction to Deep Learning http://introtodeeplearning.com
 
 ### CS224
+
 1. Stanford CS224W https://online.stanford.edu/courses/cs224w-machine-learning-graphs
 2. Stanford CS224N Natural Language Processing with Deep Learning https://online.stanford.edu/courses/cs224n-natural-language-processing-deep-learning
 3. Stanford CS224R Deep Reinforcement Learning https://online.stanford.edu/courses/cs224r-deep-reinforcement-learning
@@ -14,16 +15,17 @@
 6. Stanford CS224V Conversational Virtual Assistants with Deep Learning https://web.stanford.edu/class/cs224v/
 7. Stanford CS224S Spoken Language Processing https://web.stanford.edu/class/cs224s/
 
-
 ### Deeplearning.ai
 1. **RAG** Retrieval Augmented Generation. https://www.deeplearning.ai/short-courses/advanced-retrieval-for-ai/
 2. **RLHF** https://www.deeplearning.ai/short-courses/reinforcement-learning-from-human-feedback
 3. Building and Evaluating Advanced RAG Applications https://www.deeplearning.ai/short-courses/building-evaluating-advanced-rag
 4. MLOps Specialization. https://www.deeplearning.ai/courses/machine-learning-engineering-for-production-mlops/
 
-
-
 ### Robotics 
 Stanford CS223A Introduction to Robotics https://online.stanford.edu/courses/cs223a-introduction-robotics
 Stanford AA274A Principles of Robot Autonomy I https://online.stanford.edu/courses/aa274a-principles-robot-autonomy-i
 Stanford CS237B Principles of Robot Autonomy II https://online.stanford.edu/courses/cs237b-principles-robot-autonomy-ii
+
+### LLMs
+1. Full Fledged LLM course on Github https://github.com/mlabonne/llm-course
+2. 
