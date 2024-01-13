@@ -30,6 +30,9 @@ Stanford CS237B Principles of Robot Autonomy II https://online.stanford.edu/cour
 1. Full Fledged LLM course on Github https://github.com/mlabonne/llm-course
 2. LLM Bootcamp. fullstackdeeplearning.com
 
+### Multimodal Learning
+1. https://cmu-multicomp-lab.github.io/mmml-course/fall2020/
+
 
 ### Andrej Karpathy
 1. nanoGPT: https://youtu.be/kCc8FmEb1nY 
