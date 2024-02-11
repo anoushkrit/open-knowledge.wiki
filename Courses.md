@@ -5,7 +5,7 @@
 5. **MIT** MIT 6.S191: Deep Generative Modeling https://youtu.be/3G5hWM6jqPk
 6. **MIT** Introduction to Deep Learning http://introtodeeplearning.com
 
-### CS224
+### Stanford: CS224
 
 1. Stanford CS224W https://online.stanford.edu/courses/cs224w-machine-learning-graphs
 2. Stanford CS224N Natural Language Processing with Deep Learning https://online.stanford.edu/courses/cs224n-natural-language-processing-deep-learning
@@ -14,6 +14,9 @@
 5. Stanford CS228 Probabilistic Graphical Models: Principles and Techniques https://online.stanford.edu/courses/cs228-probabilistic-graphical-models-principles-and-techniques
 6. Stanford CS224V Conversational Virtual Assistants with Deep Learning https://web.stanford.edu/class/cs224v/
 7. Stanford CS224S Spoken Language Processing https://web.stanford.edu/class/cs224s/
+
+### Stanford : CS25 Transformers United
+1. Transformers United: https://youtube.com/playlist?list=PLoROMvodv4rNiJRchCzutFw5ItR_Z27CM&feature=shared
 
 ### Deeplearning.ai
 1. **RAG** Retrieval Augmented Generation. https://www.deeplearning.ai/short-courses/advanced-retrieval-for-ai/
