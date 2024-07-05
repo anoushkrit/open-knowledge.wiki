@@ -40,3 +40,4 @@ Stanford CS237B Principles of Robot Autonomy II https://online.stanford.edu/cour
 
 ### Andrej Karpathy
 1. nanoGPT: https://youtu.be/kCc8FmEb1nY 
+2. LLM101n https://github.com/karpathy/LLM101n
