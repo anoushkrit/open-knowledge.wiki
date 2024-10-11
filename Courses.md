@@ -35,6 +35,7 @@ Stanford CS237B Principles of Robot Autonomy II https://online.stanford.edu/cour
 3. https://www.youtube.com/watch?v=UU1WVnMk4E8 freecodecamp.org
 4. Coding LLMs from scratch. https://www.youtube.com/watch?v=quh7z1q7-uc. Sebastian Raschka
 5. Let's Build GPT https://youtu.be/kCc8FmEb1nY Andrej Karpathy
+6. IIT Delhi Course on LLMs https://lcs2-iitd.github.io/ELL881-AIL821-2401/
 
 ### Multimodal Learning
 1. https://cmu-multicomp-lab.github.io/mmml-course/fall2020/
