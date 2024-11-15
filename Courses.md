@@ -24,6 +24,11 @@
 3. Building and Evaluating Advanced RAG Applications https://www.deeplearning.ai/short-courses/building-evaluating-advanced-rag
 4. MLOps Specialization. https://www.deeplearning.ai/courses/machine-learning-engineering-for-production-mlops/
 
+
+### Coursera 
+
+1. Introduction to Machine Learning in Production. https://www.coursera.org/learn/introduction-to-machine-learning-in-production
+2. Generative AI with LLMs. https://www.coursera.org/programs/learning-program-for-family-iwira/learn/generative-ai-with-llms?source=search
 ### Robotics 
 Stanford CS223A Introduction to Robotics https://online.stanford.edu/courses/cs223a-introduction-robotics
 Stanford AA274A Principles of Robot Autonomy I https://online.stanford.edu/courses/aa274a-principles-robot-autonomy-i
