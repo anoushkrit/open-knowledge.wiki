@@ -43,7 +43,7 @@ Stanford CS237B Principles of Robot Autonomy II https://online.stanford.edu/cour
 6. IIT Delhi Course on LLMs https://lcs2-iitd.github.io/ELL881-AIL821-2401/
 7. Berkley LLM Agents MOOC https://www.youtube.com/playlist?list=PLS01nW3RtgopsNLeM936V4TNSsvvVglLc
 8. LLM Agents Berkley Course. https://rdi.berkeley.edu/llm-agents/f24
-
+9. Build LLMs from scratch. Pretraining on Unlabeled Data. https://youtu.be/Zar2TJv-sE0
 
 ### Multimodal Learning
 1. https://cmu-multicomp-lab.github.io/mmml-course/fall2020/
